@@ -1,7 +1,4 @@
-MD
-Copy
-
-# 🤖 Interview-AI
+# Interview-AI
  
 > An AI-powered fullstack web application that analyzes your resume, generates personalized interview reports, and creates a professional PDF resume — all in one place.
  
