@@ -148,7 +148,7 @@ npm install
 Create a `.env` file in the `Backend/` directory:
  
 ```env
-PORT=5000
+PORT=3000
 MONGO_URI=your_mongodb_atlas_connection_string
 JWT_SECRET=your_jwt_secret_key
 AI_API_KEY=your_ai_api_key
@@ -220,17 +220,6 @@ Blacklisted tokens are rejected on all future requests
 - [ ] Dashboard with analytics across reports
 - [ ] Email notifications for report completion
 - [ ] Support for multiple resume formats (DOCX, LinkedIn import)
----
- 
-## 🤝 Contributing
- 
-Contributions are welcome! Please follow these steps:
- 
-1. Fork the repository
-2. Create a new branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "Add your feature"`
-4. Push to the branch: `git push origin feature/your-feature`
-5. Open a Pull Request
 ---
  
 ## 👩‍💻 Author
